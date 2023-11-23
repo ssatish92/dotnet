@@ -29,3 +29,5 @@ src/MiniProfiler.Shared/ui/includes.js
 src/MiniProfiler.Shared/ui/includes.min.js
 tests/MiniProfiler.Tests/Test-*.xml
 *.trx
+config.bat
+node_modules
